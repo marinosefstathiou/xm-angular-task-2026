@@ -1,0 +1,38 @@
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+$photo-library-primary: mat.define-palette(mat.$teal-palette, 700);
+$photo-library-accent: mat.define-palette(mat.$amber-palette, A700, A400, A700);
+$photo-library-warn: mat.define-palette(mat.$red-palette);
+
+$photo-library-theme: mat.define-light-theme((
+  color: (
+    primary: $photo-library-primary,
+    accent: $photo-library-accent,
+    warn: $photo-library-warn,
+  ),
+  typography: mat.define-typography-config(),
+  density: 0,
+));
+
+@include mat.all-component-themes($photo-library-theme);
+
+:root {
+    --app-bg: #f5f7f7;
+    --app-surface: #ffffff;
+    --app-radius: 10px;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Roboto', "Helvetica Neue", sans-serif;
+    background-color: var(--app-bg);
+}
+
+* {
+    box-sizing: border-box;
+}
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

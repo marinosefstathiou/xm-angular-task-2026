@@ -1,0 +1,21 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    &_title {
+        letter-spacing: 0.02em;
+        font-weight: 600;
+        margin-right: 16px;
+    }
+
+    &_spacer {
+        flex: 1 1 auto;
+    }
+
+    &_link--active {
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+}

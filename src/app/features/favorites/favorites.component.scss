@@ -1,0 +1,18 @@
+.favorites {
+    padding: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    &_grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 16px;
+    }
+
+    &_empty {
+        text-align: center;
+        font-size: 18px;
+        color: #666;
+        margin-top: 50px;
+    }
+}

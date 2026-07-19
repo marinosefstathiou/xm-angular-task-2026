@@ -1,0 +1,13 @@
+<div class="photo-detail" *ngIf="photo; else notFound">
+  <img
+    class="photo-detail__image"
+    [src]="photo.url"
+    alt="'Photo ' + photo.id"
+  />
+  <button mat-raised-button color="warn" (click)="removeFromFavorites()">
+    Remove from Favorites
+  </button>
+</div>
+<ng-template #notFound>
+  <p class="photo-detail__not-found">Photo not found in your favorites.</p>
+</ng-template>

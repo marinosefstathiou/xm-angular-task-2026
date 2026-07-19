@@ -1,0 +1,15 @@
+<div class="favorites">
+  <ng-container *ngIf="favorite$ | async as favorites">
+    <p *ngIf="favorites.length === 0" class="favorites__empty">
+      You have no favorite photos yet.
+    </p>
+    <div class="favorites__grid" *ngIf="favorites.length > 0">
+      <app-photo-card
+        *ngFor="let photo of favorites; trackBy: trackById"
+        [photo]="photo"
+        [isFavourite]="true"
+        (cardClick)="onPhotoClick($event)"
+      ></app-photo-card>
+    </div>
+  </ng-container>
+</div>

@@ -1,0 +1,16 @@
+<div
+  class="photos"
+  appInfiniteScroll
+  [scrollDisabled]="loading"
+  (scrolled)="loadMore()"
+>
+  <div class="photos__grid">
+    <app-photo-card
+      *ngFor="let photo of photos; trackBy: trackByPhotoId"
+      [photo]="photo"
+      [isFavourite]="isFavorite(photo)"
+      (cardClick)="onPhotoClick($event)"
+    ></app-photo-card>
+  </div>
+  <app-loader *ngIf="loading"></app-loader>
+</div>

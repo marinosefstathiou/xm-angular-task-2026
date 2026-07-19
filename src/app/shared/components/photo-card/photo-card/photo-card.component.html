@@ -1,0 +1,15 @@
+<mat-card class="photo-card" (click)="onClick()">
+  <img
+    class="photo-card_image"
+    [src]="photo.url"
+    alt="'Photo ' + photo.id"
+    loading="lazy"
+  />
+  <mat-icon
+    class="photo-card_favorite-icon"
+    *ngIf="isFavourite"
+    aria-hidden="false"
+    aria-label="In favorites"
+    >favorite</mat-icon
+  >
+</mat-card>

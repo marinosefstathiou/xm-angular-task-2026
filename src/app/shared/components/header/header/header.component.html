@@ -1,0 +1,23 @@
+<mat-toolbar color="primary" class="header">
+  <span class="header_title">Photo Library</span>
+  <span class="header_spacer"></span>
+  <nav class="header_nav">
+    <a
+      mat-button
+      class="header_link"
+      routerLink="/"
+      routerLinkActive="header_link--active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      Photos
+    </a>
+    <a
+      mat-button
+      class="header_link"
+      routerLink="/favourites"
+      routerLinkActive="header_link--active"
+    >
+      Favourites
+    </a>
+  </nav>
+</mat-toolbar>
